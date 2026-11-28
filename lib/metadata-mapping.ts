@@ -13,6 +13,7 @@ export const metadataMapping = {
   ssobridge: 'SSO_Bridge.json',
   NSUM: 'NSUM.json',
   'nsum-bridge': 'nsum-bridge.json',
+  'nsum-bridge-mcdr': 'nsum-bridge-mcdr.json',
   // 可继续扩展
 } as const;
 
