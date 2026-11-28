@@ -1,6 +1,6 @@
 {
   "project": "FLFHMCL",
-  "Latest": "2.1.8",
+  "Latest": "2.1.9",
   "Project_Link": "https://github.com/HiBer2007/FLFHMCL",
   "License": "LGPL-V2.1",
   "List": [
@@ -42,6 +42,15 @@
       "release_page": "https://github.com/HiBer2007/metadata/releases/tag/FLFHMCL-2.1.8",
       "sha_256": "172a531ef94d7cbc34dcf07729a40266707a76d750f9f9e72da594bce804632a",
       "notes": "GameDir 契约：Fabric 的 --gameDir 是 HMCL 的工作目录 .hmcl；真实 Minecraft 实例 .minecraft 通过 -Dflfhmcl.gameDir 传递。"
+    },
+    {
+      "version": "2.1.9",
+      "meta_version": 3,
+      "download_link": "https://github.com/HiBer2007/metadata/releases/download/FLFHMCL-2.1.9/FLFHMCL-2.1.9.jar",
+      "release_page": "https://github.com/HiBer2007/metadata/releases/tag/FLFHMCL-2.1.9",
+      "sha_256": "b4f20de23e2929867070a3424d2ddfb8c8be6f3941cc2c96153ba85634a2e357",
+      "notes": "Agent 回退启动路径也把 Fabric --gameDir 指向 HMCL 工作目录 .hmcl；Minecraft 实例仍通过 -Dflfhmcl.gameDir 传递。"
+    }
     }
   ],
   "Dependencies": [
