@@ -1,12 +1,27 @@
 {
   "project": "nsum-bridge-mcdr",
-  "Latest": "0.3.2",
+  "Latest": "0.4.0",
   "Project_Link": "https://github.com/HiBer2007/nsum-bridge-mcdr",
   "License": "LGPL-V2.1",
   "Artifacts": {
     "policy": "MCDR 插件包（.mcdr，约 19KB）托管在 metadata public/，同时附 GitHub Release"
   },
   "List": [
+    {
+      "version": "0.4.0",
+      "meta_version": 7,
+      "download_link": "https://metadata.hibernet.top/nsum-bridge-mcdr/nsum_bridge-0.4.0.mcdr",
+      "release_page": "https://github.com/HiBer2007/nsum-bridge-mcdr/releases/tag/v0.4.0",
+      "sha_256": "268a284d2853af105e894f748e9c5f97ba02255f5832c96c3b3500ea588fa76b",
+      "size_bytes": 20090,
+      "mcdreforged_versions": [
+        ">=2.10.0"
+      ],
+      "nsum_versions": [
+        ">=1.0.7"
+      ],
+      "notes": "适配 NSUM 1.0.7：repo_preference（auto/ssh/https/http/manual）与 repo_timeout_seconds 透传 --repo-preference/--repo-timeout；多地址自动最快、单地址超时回退；CLI 同步；22 tests。"
+    },
     {
       "version": "0.3.2",
       "meta_version": 6,
