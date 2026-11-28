@@ -12,8 +12,8 @@
       "meta_version": 8,
       "download_link": "https://metadata.hibernet.top/nsum-bridge/nsum-bridge-0.4.6.17.jar",
       "release_page": "https://github.com/HiBer2007/nsum-bridge/releases/tag/v0.4.6.17",
-      "sha_256": "028caba5354cbb41665ddbac92c0935134d35bb793a6737ba3f97ed51a263c02",
-      "size_bytes": 212962,
+      "sha_256": "ad2b2511b57ede87af60a75992dab2aa7e3d62cf6c59e5210d5ee6aaad3e7b19",
+      "size_bytes": 212973,
       "flfhmcl_versions": [
         ">=2.1.6"
       ],
