@@ -1,15 +1,15 @@
 {
   "project": "NSUM",
-  "Latest": "1.0.6",
+  "Latest": "1.0.7",
   "Project_Link": "https://github.com/HiBer2007/NeoServerUpdateModpack",
   "License": "GPL-3.0",
   "Runtime": {
     "exe": "NeoServerUpdateModpack.exe",
     "layout": "hic-cli-dist",
     "notes": "产物 >10MB 走 GH Release（本项即 HIC 安装器 exe）。bridge 以 --cli --json --silent --path <runtime> --flow <内置无快捷方式流程> 调用，进度回显到 HMCL GUI；不创建桌面/开始菜单项。安装流程内置 Git（MinGit）下载/解压/定位，运行时不依赖系统 Git",
-    "installer_download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.6/NSUM_Installer_1.0.0.exe",
-    "installer_sha_256": "7ecf0862108cf71ca9f290537c04484633aa995498aabc669ee1c166c72f615a",
-    "installer_size_bytes": 83997696
+    "installer_download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Installer_1.0.0.exe",
+    "installer_sha_256": "b3376d7142cb6051f988b886ef4c5c9ceae6ac18eb18a87a1644ae7b5dfbdb1f",
+    "installer_size_bytes": 83887104
   },
   "Artifacts": {
     "policy": ">10MB 使用 GitHub Releases；<10MB 可托管在 metadata 站点 public/ 下",
@@ -19,6 +19,25 @@
     "bundled_git": "MinGit（tools/git），安装器下载并定位 ucrt64/bin/git.exe，运行时自动更新"
   },
   "List": [
+    {
+      "version": "1.0.7",
+      "meta_version": 9,
+      "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Runtime_CLI_1.0.7.zip",
+      "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.7",
+      "sha_256": "6d74a2a76633a8d3629d0c496f82b57febc7fe9e65bce3fc5665d4dcf2899511",
+      "size_bytes": 53463068,
+      "bridge_versions": [
+        ">=0.4.6.17"
+      ],
+      "installer": {
+        "name": "NSUM_Installer_1.0.0.exe",
+        "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Installer_1.0.0.exe",
+        "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.7",
+        "sha_256": "b3376d7142cb6051f988b886ef4c5c9ceae6ac18eb18a87a1644ae7b5dfbdb1f",
+        "size_bytes": 83887104
+      },
+      "notes": "多仓库地址自动选最快（并行 ls-remote 探测）、每地址独立超时（8s 探测 / 120s 克隆 / 300s 同步）超时自动切换、手动指定 --repo-preference auto|ssh|https|http|manual；主程序仓库页新增地址优先级下拉与 60s 克隆超时切换；bridge 0.4.6.17 同步支持；文档新增 1.0.7 版本并保留 1.0.6/1.0.5。"
+    },
     {
       "version": "1.0.6",
       "meta_version": 8,
@@ -114,9 +133,9 @@
   "ProblemVersions": [],
   "Installer": {
     "name": "NSUM_Installer_1.0.0.exe",
-    "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.6/NSUM_Installer_1.0.0.exe",
-    "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.6",
-    "sha_256": "7ecf0862108cf71ca9f290537c04484633aa995498aabc669ee1c166c72f615a",
-    "size_bytes": 83997696
+    "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Installer_1.0.0.exe",
+    "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.7",
+    "sha_256": "b3376d7142cb6051f988b886ef4c5c9ceae6ac18eb18a87a1644ae7b5dfbdb1f",
+    "size_bytes": 83887104
   }
 }
