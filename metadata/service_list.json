@@ -28,5 +28,20 @@
     "name": "FLF API",
     "discription": "Metadata for downloading FLF Platform API",
     "type": "flfapi"
+  },
+  {
+    "discription": "Metadata for downloading NSUM Runtime project",
+    "type": "nsum",
+    "name": "NSUM"
+  },
+  {
+    "discription": "Metadata for downloading nsum-bridge project",
+    "type": "nsum-bridge",
+    "name": "nsum-bridge"
+  },
+  {
+    "discription": "Metadata for downloading nsum-bridge-mcdr project",
+    "type": "nsum-bridge-mcdr",
+    "name": "nsum-bridge-mcdr"
   }
 ]
