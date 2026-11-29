@@ -41,8 +41,8 @@
         "name": "NSUM_Runtime_1.0.7_linux-x86_64.tar.gz",
         "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Runtime_1.0.7_linux-x86_64.tar.gz",
         "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.7",
-        "sha_256": "6b0f917cfceae0ad38b9cea126e0b57413ab3ebb9a16e3fbd6194e63e3b76a5a",
-        "size_bytes": 34752179,
+        "sha_256": "425f268024dfb09e2d42fcf4e2180f9a2526fce1dbaea4e71bdcd47486610b7f",
+        "size_bytes": 34759282,
         "platform": "linux-x86_64",
         "format": "tar.gz"
       }
@@ -151,8 +151,8 @@
     "name": "NSUM_Runtime_1.0.7_linux-x86_64.tar.gz",
     "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Runtime_1.0.7_linux-x86_64.tar.gz",
     "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.7",
-    "sha_256": "6b0f917cfceae0ad38b9cea126e0b57413ab3ebb9a16e3fbd6194e63e3b76a5a",
-    "size_bytes": 34752179,
+    "sha_256": "425f268024dfb09e2d42fcf4e2180f9a2526fce1dbaea4e71bdcd47486610b7f",
+    "size_bytes": 34759282,
     "platform": "linux-x86_64",
     "format": "tar.gz"
   }
