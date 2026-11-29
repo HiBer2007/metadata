@@ -12,8 +12,8 @@
       "meta_version": 8,
       "download_link": "https://metadata.hibernet.top/nsum-bridge-mcdr/nsum_bridge-0.5.0.mcdr",
       "release_page": "https://github.com/HiBer2007/nsum-bridge-mcdr/releases/tag/v0.5.0",
-      "sha_256": "540bc1498d638cdd03741989deca813ba63c57150617fef8e4cda575030652f7",
-      "size_bytes": 25706,
+      "sha_256": "6765ba33c9be9c9f003510c2d6422b78611db65e70e6f4b8f9ca67ce3214dccf",
+      "size_bytes": 25815,
       "mcdreforged_versions": [
         ">=2.10.0"
       ],
