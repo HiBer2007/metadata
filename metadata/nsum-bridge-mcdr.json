@@ -20,7 +20,7 @@
       "nsum_versions": [
         ">=1.0.7"
       ],
-      "notes": ".nsumpack 导入（pack_format 2/3、repository.urls、embedded SHA-256 缓存、旧 overrides 回退）；MCDR 命令 !!nsum status/sync/install；NeoForge/Velocity/Waterfall 服务端更新增强；26 tests。"
+      "notes": ".nsumpack 导入（pack_format 2/3、repository.urls、embedded SHA-256 缓存、旧 overrides 回退）；MCDR 命令 !!nsum status/sync/install；NeoForge/Velocity/Waterfall 服务端更新增强；28 tests。"
     },
     {
       "version": "0.4.0",
