@@ -1,12 +1,27 @@
 {
   "project": "nsum-bridge-mcdr",
-  "Latest": "0.5.0",
+  "Latest": "0.5.1",
   "Project_Link": "https://github.com/HiBer2007/nsum-bridge-mcdr",
   "License": "LGPL-V2.1",
   "Artifacts": {
     "policy": "MCDR 插件包（.mcdr，约 19KB）托管在 metadata public/，同时附 GitHub Release"
   },
   "List": [
+    {
+      "version": "0.5.1",
+      "meta_version": 9,
+      "download_link": "https://metadata.hibernet.top/nsum-bridge-mcdr/nsum_bridge-0.5.1.mcdr",
+      "release_page": "https://github.com/HiBer2007/nsum-bridge-mcdr/releases/tag/v0.5.1",
+      "sha_256": "cde13ea209a9b0a0e943858e7fafc0223f8f40826921acb9e3f9543f0caedb32",
+      "size_bytes": 26953,
+      "mcdreforged_versions": [
+        ">=2.10.0"
+      ],
+      "nsum_versions": [
+        ">=1.0.7"
+      ],
+      "notes": "修复旧包 core=vanilla 但 modloader=neoforge/forge/fabric/quilt 时的核心推断，并自动写入 MCDR start_command（Forge/NeoForge 用 bash run.sh nogui）；保留自定义命令。32 tests。"
+    },
     {
       "version": "0.5.0",
       "meta_version": 8,
