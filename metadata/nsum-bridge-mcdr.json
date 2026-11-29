@@ -20,7 +20,7 @@
       "nsum_versions": [
         ">=1.0.7"
       ],
-      "notes": "NeoForge/Forge/Fabric/Quilt 安装器优先使用 .nsum/cache，官方失败回退 BMCLAPI 与已有缓存；installer_timeout_seconds/installer_mirrors 可配置；同步后 git ls-remote 刷新 sourceCommit。36 tests。"
+      "notes": "NeoForge/Forge/Fabric/Quilt 安装器优先使用 .nsum/cache，官方失败回退 BMCLAPI 与已有缓存；installer_timeout_seconds/installer_mirrors 可配置；同步后 git ls-remote 刷新 sourceCommit。37 tests。"
     },
     {
       "version": "0.5.1",
