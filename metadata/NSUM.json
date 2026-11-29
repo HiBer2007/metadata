@@ -8,8 +8,8 @@
     "layout": "hic-cli-dist",
     "notes": "产物 >10MB 走 GH Release（本项即 HIC 安装器 exe）。bridge 以 --cli --json --silent --path <runtime> --flow <内置无快捷方式流程> 调用，进度回显到 HMCL GUI；不创建桌面/开始菜单项。安装流程内置 Git（MinGit）下载/解压/定位，运行时不依赖系统 Git",
     "installer_download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Installer_1.0.0.exe",
-    "installer_sha_256": "ef2f48726c4a71f126c34a2a40182a12c216e9f3f1510db332a2e982fd52d45a",
-    "installer_size_bytes": 83915264
+    "installer_sha_256": "759e1d93c278d02c660a99966b97d26c238adfcedb54093cde178b6000cbff25",
+    "installer_size_bytes": 79134208
   },
   "Artifacts": {
     "policy": ">10MB 使用 GitHub Releases；<10MB 可托管在 metadata 站点 public/ 下",
@@ -21,11 +21,11 @@
   "List": [
     {
       "version": "1.0.7",
-      "meta_version": 10,
+      "meta_version": 11,
       "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Runtime_CLI_1.0.7.zip",
       "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.7",
-      "sha_256": "f44698acdb66592fcc2bf68b1881ef653cc95f41ccf1df66ca7c127eb24230aa",
-      "size_bytes": 53491867,
+      "sha_256": "9a6a1f8edccb26269162d7782664d5e5c9930195595c500fbd72fef2ef7f957b",
+      "size_bytes": 49484328,
       "bridge_versions": [
         ">=0.4.6.17"
       ],
@@ -33,16 +33,16 @@
         "name": "NSUM_Installer_1.0.0.exe",
         "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Installer_1.0.0.exe",
         "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.7",
-        "sha_256": "ef2f48726c4a71f126c34a2a40182a12c216e9f3f1510db332a2e982fd52d45a",
-        "size_bytes": 83915264
+        "sha_256": "759e1d93c278d02c660a99966b97d26c238adfcedb54093cde178b6000cbff25",
+        "size_bytes": 79134208
       },
-      "notes": "多仓库地址自动选最快（并行 ls-remote 探测）、每地址独立超时（8s 探测 / 120s 克隆 / 300s 同步）超时自动切换、手动指定 --repo-preference auto|ssh|https|http|manual；主程序仓库页新增地址优先级下拉与 60s 克隆超时切换；bridge 0.4.6.17 同步支持；文档新增 1.0.7 版本并保留 1.0.6/1.0.5。 Linux CLI 首次发布（tar.gz，纯 CLI，无 GUI/HCI，内置 Qt 运行库）。",
+      "notes": "多仓库地址自动选最快（并行 ls-remote 探测）、每地址独立超时（8s 探测 / 120s 克隆 / 300s 同步）超时自动切换、手动指定 --repo-preference auto|ssh|https|http|manual；主程序仓库页新增地址优先级下拉与 60s 克隆超时切换；bridge 0.4.6.17 同步支持；文档新增 1.0.7 版本并保留 1.0.6/1.0.5。 Linux CLI 首次发布（tar.gz，纯 CLI，无 GUI/HCI，内置 Qt 运行库）。 修复旧包 core=vanilla 但 modloader=neoforge 的核心推断；Editor/CLI 服务端分支默认按加载器推断 core。",
       "linux": {
         "name": "NSUM_Runtime_1.0.7_linux-x86_64.tar.gz",
         "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Runtime_1.0.7_linux-x86_64.tar.gz",
         "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.7",
-        "sha_256": "425f268024dfb09e2d42fcf4e2180f9a2526fce1dbaea4e71bdcd47486610b7f",
-        "size_bytes": 34759282,
+        "sha_256": "539801f2676e9b520559da4d1e2a9c5d9adb58b204fca97c806518f9513a2978",
+        "size_bytes": 34755975,
         "platform": "linux-x86_64",
         "format": "tar.gz"
       }
@@ -144,15 +144,15 @@
     "name": "NSUM_Installer_1.0.0.exe",
     "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Installer_1.0.0.exe",
     "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.7",
-    "sha_256": "ef2f48726c4a71f126c34a2a40182a12c216e9f3f1510db332a2e982fd52d45a",
-    "size_bytes": 83915264
+    "sha_256": "759e1d93c278d02c660a99966b97d26c238adfcedb54093cde178b6000cbff25",
+    "size_bytes": 79134208
   },
   "Linux": {
     "name": "NSUM_Runtime_1.0.7_linux-x86_64.tar.gz",
     "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Runtime_1.0.7_linux-x86_64.tar.gz",
     "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.7",
-    "sha_256": "425f268024dfb09e2d42fcf4e2180f9a2526fce1dbaea4e71bdcd47486610b7f",
-    "size_bytes": 34759282,
+    "sha_256": "539801f2676e9b520559da4d1e2a9c5d9adb58b204fca97c806518f9513a2978",
+    "size_bytes": 34755975,
     "platform": "linux-x86_64",
     "format": "tar.gz"
   }
