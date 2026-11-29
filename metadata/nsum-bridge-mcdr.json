@@ -1,12 +1,27 @@
 {
   "project": "nsum-bridge-mcdr",
-  "Latest": "0.5.1",
+  "Latest": "0.5.2",
   "Project_Link": "https://github.com/HiBer2007/nsum-bridge-mcdr",
   "License": "LGPL-V2.1",
   "Artifacts": {
     "policy": "MCDR 插件包（.mcdr，约 19KB）托管在 metadata public/，同时附 GitHub Release"
   },
   "List": [
+    {
+      "version": "0.5.2",
+      "meta_version": 10,
+      "download_link": "https://metadata.hibernet.top/nsum-bridge-mcdr/nsum_bridge-0.5.2.mcdr",
+      "release_page": "https://github.com/HiBer2007/nsum-bridge-mcdr/releases/tag/v0.5.2",
+      "sha_256": "d7c2697af22ec304ba4315548db2646792db322f90b049ffe5cb769673e6fb82",
+      "size_bytes": 28499,
+      "mcdreforged_versions": [
+        ">=2.10.0"
+      ],
+      "nsum_versions": [
+        ">=1.0.7"
+      ],
+      "notes": "NeoForge/Forge/Fabric/Quilt 安装器优先使用 .nsum/cache，官方失败回退 BMCLAPI 与已有缓存；installer_timeout_seconds/installer_mirrors 可配置；同步后 git ls-remote 刷新 sourceCommit。36 tests。"
+    },
     {
       "version": "0.5.1",
       "meta_version": 9,
