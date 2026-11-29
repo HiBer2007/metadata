@@ -1,12 +1,27 @@
 {
   "project": "nsum-bridge-mcdr",
-  "Latest": "0.5.2",
+  "Latest": "0.5.3",
   "Project_Link": "https://github.com/HiBer2007/nsum-bridge-mcdr",
   "License": "LGPL-V2.1",
   "Artifacts": {
     "policy": "MCDR 插件包（.mcdr，约 19KB）托管在 metadata public/，同时附 GitHub Release"
   },
   "List": [
+    {
+      "version": "0.5.3",
+      "meta_version": 11,
+      "download_link": "https://metadata.hibernet.top/nsum-bridge-mcdr/nsum_bridge-0.5.3.mcdr",
+      "release_page": "https://github.com/HiBer2007/nsum-bridge-mcdr/releases/tag/v0.5.3",
+      "sha_256": "50e8d50cbc462e3b01a22d94d987b4f8a5e915bb80b451bb2bd1ed13aed977cd",
+      "size_bytes": 29718,
+      "mcdreforged_versions": [
+        ">=2.10.0"
+      ],
+      "nsum_versions": [
+        ">=1.0.7"
+      ],
+      "notes": "NeoForge libraries 优先 BMCLAPI、ForgeCDN、官方；自动改写安装器内嵌 maven URL；_run 超时杀进程组；MCDR 配置用 modify_mcdr_config 直接保存。40 tests。"
+    },
     {
       "version": "0.5.2",
       "meta_version": 10,
