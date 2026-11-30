@@ -1,12 +1,27 @@
 {
   "project": "nsum-bridge",
-  "Latest": "0.4.13",
+  "Latest": "0.4.14",
   "Project_Link": "https://github.com/HiBer2007/nsum-bridge",
   "License": "LGPL-V2.1",
   "Artifacts": {
     "policy": ">10MB 用 GitHub Releases；<10MB 可托管在 metadata public/（本 jar 约 200KB，托管在 metadata Releases）"
   },
   "List": [
+    {
+      "version": "0.4.14",
+      "meta_version": 14,
+      "download_link": "https://metadata.hibernet.top/nsum-bridge/nsum-bridge-0.4.14.jar",
+      "release_page": "https://github.com/HiBer2007/nsum-bridge/releases/tag/v0.4.14",
+      "sha_256": "184793c0aa054073413a67c4ae4e445cabfd10c922487c17b1bee9945748d694",
+      "size_bytes": 227646,
+      "flfhmcl_versions": [
+        ">=2.1.6"
+      ],
+      "nsum_versions": [
+        ">=1.0.7"
+      ],
+      "notes": "启动前隔离无效 mods/*.jar（zip END header 修复）；分支选择遮罩/回退；导入进度；40 tests。"
+    },
     {
       "version": "0.4.13",
       "meta_version": 13,
