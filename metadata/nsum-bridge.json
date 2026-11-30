@@ -1,12 +1,27 @@
 {
   "project": "nsum-bridge",
-  "Latest": "0.4.9",
+  "Latest": "0.4.12",
   "Project_Link": "https://github.com/HiBer2007/nsum-bridge",
   "License": "LGPL-V2.1",
   "Artifacts": {
     "policy": ">10MB 用 GitHub Releases；<10MB 可托管在 metadata public/（本 jar 约 200KB，托管在 metadata Releases）"
   },
   "List": [
+    {
+      "version": "0.4.12",
+      "meta_version": 12,
+      "download_link": "https://metadata.hibernet.top/nsum-bridge/nsum-bridge-0.4.12.jar",
+      "release_page": "https://github.com/HiBer2007/nsum-bridge/releases/tag/v0.4.12",
+      "sha_256": "074642b8f76625d561f2c813fe09ef50fb79abda1d2c0655f41bf6c291e02df4",
+      "size_bytes": 224285,
+      "flfhmcl_versions": [
+        ">=2.1.6"
+      ],
+      "nsum_versions": [
+        ">=1.0.7"
+      ],
+      "notes": "分支选择改为启动进度窗口内嵌遮罩层；深色卡片与选中/悬停配色；修复上一步回退和列表选中；38 tests。"
+    },
     {
       "version": "0.4.9",
       "meta_version": 11,
