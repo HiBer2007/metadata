@@ -1,12 +1,27 @@
 {
   "project": "nsum-bridge",
-  "Latest": "0.4.12",
+  "Latest": "0.4.13",
   "Project_Link": "https://github.com/HiBer2007/nsum-bridge",
   "License": "LGPL-V2.1",
   "Artifacts": {
     "policy": ">10MB 用 GitHub Releases；<10MB 可托管在 metadata public/（本 jar 约 200KB，托管在 metadata Releases）"
   },
   "List": [
+    {
+      "version": "0.4.13",
+      "meta_version": 13,
+      "download_link": "https://metadata.hibernet.top/nsum-bridge/nsum-bridge-0.4.13.jar",
+      "release_page": "https://github.com/HiBer2007/nsum-bridge/releases/tag/v0.4.13",
+      "sha_256": "c2ed78541e3b1dfcf5adc492669efebbe4935ad72d77d4458aade231fca9462d",
+      "size_bytes": 224267,
+      "flfhmcl_versions": [
+        ">=2.1.6"
+      ],
+      "nsum_versions": [
+        ">=1.0.7"
+      ],
+      "notes": "分支选择保持三步；修复上一步回退与列表选中；切换 Git 分支重载整合包；深色遮罩层与配色；38 tests。"
+    },
     {
       "version": "0.4.12",
       "meta_version": 12,
