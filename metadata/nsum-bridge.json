@@ -1,12 +1,27 @@
 {
   "project": "nsum-bridge",
-  "Latest": "0.4.8",
+  "Latest": "0.4.9",
   "Project_Link": "https://github.com/HiBer2007/nsum-bridge",
   "License": "LGPL-V2.1",
   "Artifacts": {
     "policy": ">10MB 用 GitHub Releases；<10MB 可托管在 metadata public/（本 jar 约 200KB，托管在 metadata Releases）"
   },
   "List": [
+    {
+      "version": "0.4.9",
+      "meta_version": 11,
+      "download_link": "https://metadata.hibernet.top/nsum-bridge/nsum-bridge-0.4.9.jar",
+      "release_page": "https://github.com/HiBer2007/nsum-bridge/releases/tag/v0.4.9",
+      "sha_256": "acc5f2ffc490ff35e43be1c0e305aa546184b88fbdad92a61f27067a646e2d12",
+      "size_bytes": 221686,
+      "flfhmcl_versions": [
+        ">=2.1.6"
+      ],
+      "nsum_versions": [
+        ">=1.0.7"
+      ],
+      "notes": "修复启动前分支选择面板布局（列表不再覆盖状态/按钮，主题化样式）；导入分步进度与未注册目录恢复；38 tests。"
+    },
     {
       "version": "0.4.8",
       "meta_version": 10,
