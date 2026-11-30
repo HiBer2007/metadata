@@ -1,12 +1,27 @@
 {
   "project": "nsum-bridge",
-  "Latest": "0.4.7",
+  "Latest": "0.4.8",
   "Project_Link": "https://github.com/HiBer2007/nsum-bridge",
   "License": "LGPL-V2.1",
   "Artifacts": {
     "policy": ">10MB 用 GitHub Releases；<10MB 可托管在 metadata public/（本 jar 约 200KB，托管在 metadata Releases）"
   },
   "List": [
+    {
+      "version": "0.4.8",
+      "meta_version": 10,
+      "download_link": "https://metadata.hibernet.top/nsum-bridge/nsum-bridge-0.4.8.jar",
+      "release_page": "https://github.com/HiBer2007/nsum-bridge/releases/tag/v0.4.8",
+      "sha_256": "1510cf24b1cbdc39a514d8ef6bf19e878a01a9ffb7df67b79effdc63b5200afa",
+      "size_bytes": 221299,
+      "flfhmcl_versions": [
+        ">=2.1.6"
+      ],
+      "nsum_versions": [
+        ">=1.0.7"
+      ],
+      "notes": "导入进度细化：分步骤 Task、附带文件逐文件、Runtime 同步阶段/百分比；包含未注册版本目录恢复；38 tests。"
+    },
     {
       "version": "0.4.7",
       "meta_version": 9,
