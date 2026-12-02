@@ -1,15 +1,15 @@
 {
   "project": "NSUM",
-  "Latest": "1.0.9",
+  "Latest": "1.0.10",
   "Project_Link": "https://github.com/HiBer2007/NeoServerUpdateModpack",
   "License": "GPL-3.0",
   "Runtime": {
     "exe": "NeoServerUpdateModpack.exe",
     "layout": "hic-cli-dist",
     "notes": "产物 >10MB 走 GH Release（本项即 HIC 安装器 exe）。bridge 以 --cli --json --silent --path <runtime> --flow <内置无快捷方式流程> 调用，进度回显到 HMCL GUI；不创建桌面/开始菜单项。安装流程内置 Git（MinGit）下载/解压/定位，运行时不依赖系统 Git",
-    "installer_download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.9/NSUM_Installer_1.0.0.exe",
-    "installer_sha_256": "b27a95bd8fd6ecfbf4eaeaf79200961928503063b9fed2a0de550ea2809e5bbf",
-    "installer_size_bytes": 79028224
+    "installer_download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.10/NSUM_Installer_1.0.0.exe",
+    "installer_sha_256": "0004d117c5944f1427ebb8e82e38f1b5c9fb557916e4c37459da6352d030ef46",
+    "installer_size_bytes": 79119872
   },
   "Artifacts": {
     "policy": ">10MB 使用 GitHub Releases；<10MB 可托管在 metadata 站点 public/ 下",
@@ -19,6 +19,34 @@
     "bundled_git": "MinGit（tools/git），安装器下载并定位 ucrt64/bin/git.exe，运行时自动更新"
   },
   "List": [
+    {
+      "version": "1.0.10",
+      "meta_version": 14,
+      "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.10/NSUM_Runtime_CLI_1.0.10.zip",
+      "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.10",
+      "sha_256": "d374470d220af1a1efe3bd4735a06aaf47bbfbc1441e4db8297fe32f77b0c54f",
+      "size_bytes": 49475406,
+      "bridge_versions": [
+        ">=0.4.6.17"
+      ],
+      "installer": {
+        "name": "NSUM_Installer_1.0.0.exe",
+        "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.10/NSUM_Installer_1.0.0.exe",
+        "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.10",
+        "sha_256": "0004d117c5944f1427ebb8e82e38f1b5c9fb557916e4c37459da6352d030ef46",
+        "size_bytes": 79119872
+      },
+      "linux": {
+        "name": "NSUM_Runtime_1.0.10_linux-x86_64.tar.gz",
+        "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.10/NSUM_Runtime_1.0.10_linux-x86_64.tar.gz",
+        "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.10",
+        "sha_256": "634d2c8a4029f9a6f6edf9568475966fe7964748bef9a35766b26dedd3b94c28",
+        "size_bytes": 35073228,
+        "platform": "linux-x86_64",
+        "format": "tar.gz"
+      },
+      "notes": "Unicode/中文路径全面修复：Runtime 安装目录、工作区、目标实例、插件加载、配置/指针/导出均 UTF-8；stepSyncTarget 失败使 exec build 返回 1，不再 0 files synced + success。中文路径实测 client-Voxy 286 files synced、fml.toml earlyWindowProvider 正确。1.0.10.0.1.16。"
+    },
     {
       "version": "1.0.9",
       "meta_version": 13,
@@ -198,17 +226,17 @@
   "ProblemVersions": [],
   "Installer": {
     "name": "NSUM_Installer_1.0.0.exe",
-    "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.9/NSUM_Installer_1.0.0.exe",
-    "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.9",
-    "sha_256": "b27a95bd8fd6ecfbf4eaeaf79200961928503063b9fed2a0de550ea2809e5bbf",
-    "size_bytes": 79028224
+    "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.10/NSUM_Installer_1.0.0.exe",
+    "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.10",
+    "sha_256": "0004d117c5944f1427ebb8e82e38f1b5c9fb557916e4c37459da6352d030ef46",
+    "size_bytes": 79119872
   },
   "Linux": {
-    "name": "NSUM_Runtime_1.0.9_linux-x86_64.tar.gz",
-    "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.9/NSUM_Runtime_1.0.9_linux-x86_64.tar.gz",
-    "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.9",
-    "sha_256": "e2ea90af6d62d392ad0285a13010d7689ea56c20fc0953065c2d8ee3d9f27128",
-    "size_bytes": 35075072,
+    "name": "NSUM_Runtime_1.0.10_linux-x86_64.tar.gz",
+    "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.10/NSUM_Runtime_1.0.10_linux-x86_64.tar.gz",
+    "release_page": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/tag/v1.0.10",
+    "sha_256": "634d2c8a4029f9a6f6edf9568475966fe7964748bef9a35766b26dedd3b94c28",
+    "size_bytes": 35073228,
     "platform": "linux-x86_64",
     "format": "tar.gz"
   }
