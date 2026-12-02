@@ -143,21 +143,6 @@
       "notes": "版本号改为三段式（0.4.7）；修复导入 .nsumpack 时未注册版本目录导致 FileAlreadyExistsException；38 tests。"
     },
     {
-      "version": "0.4.6.17",
-      "meta_version": 8,
-      "download_link": "https://metadata.hibernet.top/nsum-bridge/nsum-bridge-0.4.6.17.jar",
-      "release_page": "https://github.com/HiBer2007/nsum-bridge/releases/tag/v0.4.6.17",
-      "sha_256": "ad2b2511b57ede87af60a75992dab2aa7e3d62cf6c59e5210d5ee6aaad3e7b19",
-      "size_bytes": 212973,
-      "flfhmcl_versions": [
-        ">=2.1.6"
-      ],
-      "nsum_versions": [
-        ">=1.0.7"
-      ],
-      "notes": "多地址并行探测取最快；探测 8s / 克隆 180s / 同步 300s 独立超时并自动切换；repo.properties 支持 preference=auto|ssh|https|http|manual|<URL>；已有检出 remote set-url 复用；36 tests。"
-    },
-    {
       "version": "0.4.6",
       "meta_version": 8,
       "download_link": "https://github.com/HiBer2007/metadata/releases/download/nsum-bridge-0.4.6/nsum-bridge-0.4.6.jar",
