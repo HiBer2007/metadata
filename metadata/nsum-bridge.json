@@ -12,15 +12,15 @@
       "meta_version": 18,
       "download_link": "https://github.com/HiBer2007/metadata/releases/download/nsum-bridge-0.4.18/nsum-bridge-0.4.18.jar",
       "release_page": "https://github.com/HiBer2007/metadata/releases/tag/nsum-bridge-0.4.18",
-      "sha_256": "ec2a38a7555a73f21072e93a072b3ae8e393d2fdbca34189286b9a36897a625c",
-      "size_bytes": 226904,
+      "sha_256": "8a6d984ca3ad2bf53d608fbcf64c451536092c2a729e2fd912b00619d6b7ec47",
+      "size_bytes": 227686,
       "flfhmcl_versions": [
         ">=2.1.6"
       ],
       "nsum_versions": [
         ">=1.0.14"
       ],
-      "notes": "NSUM Runtime 改回 HMCL FileDownloadTask，使 PDL 能接管并恢复原生速度/任务 UI；HMCL 3.17.3 目标。"
+      "notes": "NSUM Runtime 改回 HMCL FileDownloadTask，使 PDL 能接管并恢复原生速度/任务 UI；分支向导新增「一直使用」，按实例记住 Git+整合包分支，后续跳过向导；HMCL 3.17.3 目标。"
     },
     {
       "version": "0.4.17",
