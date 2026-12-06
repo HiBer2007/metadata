@@ -12,15 +12,15 @@
       "meta_version": 18,
       "download_link": "https://github.com/HiBer2007/metadata/releases/download/nsum-bridge-0.4.18/nsum-bridge-0.4.18.jar",
       "release_page": "https://github.com/HiBer2007/metadata/releases/tag/nsum-bridge-0.4.18",
-      "sha_256": "367941818d076792892b77f32a28614cd84483a4d310de643b993646fa1df867",
-      "size_bytes": 228306,
+      "sha_256": "45d29fb2d63012038367692a16e74fc632f365e88256b5803be694de205916ab",
+      "size_bytes": 229512,
       "flfhmcl_versions": [
         ">=2.1.6"
       ],
       "nsum_versions": [
         ">=1.0.14"
       ],
-      "notes": "NSUM Runtime 改回 HMCL FileDownloadTask，使 PDL 能接管并恢复原生速度/任务 UI；分支向导新增「一直使用」，并可在 NSUM 实例管理中恢复向导；HMCL 3.17.3 目标。"
+      "notes": "NSUM Runtime 改回 HMCL FileDownloadTask，使 PDL 能接管并恢复原生速度/任务 UI；分支向导新增「一直使用」，并可在 NSUM 管理或实例原生游戏设置中恢复向导；HMCL 3.17.3 目标。"
     },
     {
       "version": "0.4.17",
