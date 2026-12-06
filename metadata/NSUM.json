@@ -27,7 +27,7 @@
       "sha_256": "10c9d098499636a0ab49bc2d447c73478dbdc50629b8584614f0ac6500219e8b",
       "size_bytes": 49518775,
       "bridge_versions": [
-        ">=0.4.6.17"
+        ">=0.4.6"
       ],
       "installer": {
         "name": "NSUM_Installer_1.0.0.exe",
@@ -55,7 +55,7 @@
       "sha_256": "ad707811c6f2cbe4e6c84d173aca9f5a807ff824a73effb6b1eca22cce103cff",
       "size_bytes": 49517749,
       "bridge_versions": [
-        ">=0.4.6.17"
+        ">=0.4.6"
       ],
       "installer": {
         "name": "NSUM_Installer_1.0.0.exe",
@@ -83,7 +83,7 @@
       "sha_256": "c00511c48fe83581bb75e31bc0ec42a503535e9a37f63765f5544b71dc4bf1a6",
       "size_bytes": 49512223,
       "bridge_versions": [
-        ">=0.4.6.17"
+        ">=0.4.6"
       ],
       "installer": {
         "name": "NSUM_Installer_1.0.0.exe",
@@ -111,7 +111,7 @@
       "sha_256": "42aa3fda2d1e8ff2ee3a10e9710ab9fa411d5aab4a142663d0e827fec0506085",
       "size_bytes": 49511926,
       "bridge_versions": [
-        ">=0.4.6.17"
+        ">=0.4.6"
       ],
       "installer": {
         "name": "NSUM_Installer_1.0.0.exe",
@@ -139,7 +139,7 @@
       "sha_256": "2052887a60a7f94a5f51d7a5bef653c7e7bd97ae3e2fd31e18817d38d5b21846",
       "size_bytes": 49483668,
       "bridge_versions": [
-        ">=0.4.6.17"
+        ">=0.4.6"
       ],
       "installer": {
         "name": "NSUM_Installer_1.0.0.exe",
@@ -167,7 +167,7 @@
       "sha_256": "e48f22fe5245f973d1fbd80697cca873f9723368b7510bb8839a3cdc1f1de7d0",
       "size_bytes": 49377785,
       "bridge_versions": [
-        ">=0.4.6.17"
+        ">=0.4.6"
       ],
       "installer": {
         "name": "NSUM_Installer_1.0.0.exe",
@@ -195,7 +195,7 @@
       "sha_256": "92823ddeb8e4f6d2bb4fd34b0df206d24629fda8e648776d64894a2558676942",
       "size_bytes": 49370928,
       "bridge_versions": [
-        ">=0.4.6.17"
+        ">=0.4.6"
       ],
       "installer": {
         "name": "NSUM_Installer_1.0.0.exe",
@@ -223,7 +223,7 @@
       "sha_256": "9a6a1f8edccb26269162d7782664d5e5c9930195595c500fbd72fef2ef7f957b",
       "size_bytes": 49484328,
       "bridge_versions": [
-        ">=0.4.6.17"
+        ">=0.4.6"
       ],
       "installer": {
         "name": "NSUM_Installer_1.0.0.exe",
@@ -232,7 +232,7 @@
         "sha_256": "759e1d93c278d02c660a99966b97d26c238adfcedb54093cde178b6000cbff25",
         "size_bytes": 79134208
       },
-      "notes": "多仓库地址自动选最快（并行 ls-remote 探测）、每地址独立超时（8s 探测 / 120s 克隆 / 300s 同步）超时自动切换、手动指定 --repo-preference auto|ssh|https|http|manual；主程序仓库页新增地址优先级下拉与 60s 克隆超时切换；bridge 0.4.6.17 同步支持；文档新增 1.0.7 版本并保留 1.0.6/1.0.5。 Linux CLI 首次发布（tar.gz，纯 CLI，无 GUI/HCI，内置 Qt 运行库）。 修复旧包 core=vanilla 但 modloader=neoforge 的核心推断；Editor/CLI 服务端分支默认按加载器推断 core。",
+      "notes": "多仓库地址自动选最快（并行 ls-remote 探测）、每地址独立超时（8s 探测 / 120s 克隆 / 300s 同步）超时自动切换、手动指定 --repo-preference auto|ssh|https|http|manual；主程序仓库页新增地址优先级下拉与 60s 克隆超时切换；bridge 0.4.6 同步支持；文档新增 1.0.7 版本并保留 1.0.6/1.0.5。 Linux CLI 首次发布（tar.gz，纯 CLI，无 GUI/HCI，内置 Qt 运行库）。 修复旧包 core=vanilla 但 modloader=neoforge 的核心推断；Editor/CLI 服务端分支默认按加载器推断 core。",
       "linux": {
         "name": "NSUM_Runtime_1.0.7_linux-x86_64.tar.gz",
         "download_link": "https://github.com/HiBer2007/NeoServerUpdateModpack/releases/download/v1.0.7/NSUM_Runtime_1.0.7_linux-x86_64.tar.gz",

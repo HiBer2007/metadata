@@ -51,7 +51,6 @@
       "sha_256": "b4f20de23e2929867070a3424d2ddfb8c8be6f3941cc2c96153ba85634a2e357",
       "notes": "Agent 回退启动路径也把 Fabric --gameDir 指向 HMCL 工作目录 .hmcl；Minecraft 实例仍通过 -Dflfhmcl.gameDir 传递。"
     }
-    }
   ],
   "Dependencies": [
     {
